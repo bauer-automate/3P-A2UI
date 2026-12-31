@@ -64,7 +64,7 @@ __metadata:
     antlr-ng: "npm:1.0.10"
     antlr4ng: "npm:3.0.16"
     eslint: "npm:^10.4.1"
-    js-yaml: "npm:^4.3.0"
+    js-yaml: "npm:^4.3.3"
     typescript: "npm:6.0.3"
     vitest: "npm:^4.1.8"
     wireit: "npm:^0.15.0-pre.2"
@@ -227,7 +227,7 @@ __metadata:
     "@types/node": "npm:^25.9.3"
     eslint: "npm:^10.4.1"
     express: "npm:^5.2.1"
-    js-yaml: "npm:^4.3.0"
+    js-yaml: "npm:^4.3.3"
     prettier: "npm:^3.8.4"
     typescript: "npm:5.9.3"
     vitest: "npm:^4.1.8"
@@ -252,7 +252,7 @@ __metadata:
     ajv: "npm:^8.17.1"
     ajv-formats: "npm:^3.0.1"
     eslint: "npm:^10.4.1"
-    js-yaml: "npm:^4.3.0"
+    js-yaml: "npm:^4.3.3"
     lit: "npm:^3.3.3"
     prettier: "npm:^3.8.4"
     react: "npm:^19.2.7"
@@ -350,7 +350,7 @@ __metadata:
     dompurify: "npm:^3.4.17"
     eslint: "npm:^10.4.1"
     gts: "npm:^7.0.0"
-    js-yaml: "npm:^4.1.0"
+    js-yaml: "npm:^4.3.3"
     jsdom: "npm:^29.1.1"
     markdown-it: "npm:^14.2.0"
     prettier: "npm:^3.8.4"
@@ -565,7 +565,7 @@ __metadata:
     eslint: "npm:^10.4.1"
     google-artifactregistry-auth: "npm:^3.5.0"
     gts: "npm:^7.0.0"
-    js-yaml: "npm:^4.3.0"
+    js-yaml: "npm:^4.3.3"
     jsdom: "npm:^29.1.1"
     json-schema-to-zod: "npm:^2.8.1"
     lit: "npm:^3.3.3"
@@ -16888,7 +16888,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"js-yaml@npm:^4.1.0, js-yaml@npm:^4.1.1, js-yaml@npm:^4.3.0":
+"js-yaml@npm:^4.1.0, js-yaml@npm:^4.1.1":
   version: 4.3.0
   resolution: "js-yaml@npm:4.3.0"
   dependencies:
@@ -16896,6 +16896,17 @@ __metadata:
   bin:
     js-yaml: bin/js-yaml.js
   checksum: 10c0/058b30473d6915ca5b4feb11e2f7d4d97242f98d00a798ed48dd90b46b7c640398afe9128c5db22c5300f8c6528fe2a174b9a93f351a70ebc28c6203938d8bff
+  languageName: node
+  linkType: hard
+
+"js-yaml@npm:^4.3.3":
+  version: 4.3.3
+  resolution: "js-yaml@npm:4.3.3"
+  dependencies:
+    argparse: "npm:^2.0.1"
+  bin:
+    js-yaml: bin/js-yaml.js
+  checksum: 10c0/263e4a8fbb922b005e4a5bd171b5695e3fb3e1f689b9cb63cbf07a004289a37ce4dcdd3e5b2a414fbf00d29d2be5734484598dfb4c50235622d71b08b9bc0894
   languageName: node
   linkType: hard
 
